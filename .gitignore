@@ -1,0 +1,4 @@
+node_modules/
+test/.tmp-host/
+test/.dsh-home/
+*.tmp

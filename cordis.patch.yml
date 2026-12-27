@@ -1,0 +1,7 @@
+# dsh-prompt-optimizer bundle patch: inserts the host half into the profile's
+# layer stack. The plugin is host-only in v0.1 (no browser panel; ⑦ UI 待定):
+# it injects the optimization rules and registers six model-facing tools.
+# Remove this row (or uninstall the bundle) to stop loading it.
+- insert:
+    - id: dsh-prompt-optimizer
+      name: 'dsh-prompt-optimizer'
